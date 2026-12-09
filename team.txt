@@ -1,0 +1,6 @@
+team lists 
+  grouo A 
+    mahesh
+    kiran 
+    ghost 
+    makarov
